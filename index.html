@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Excellence International School | Shaping Future Leaders</title>
+    <meta name="description" content="Premium CBSE-affiliated school providing world-class education with academic excellence, innovation, and holistic development. Admissions open for 2026-27.">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/design-system.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%232563EB' rx='20' width='100' height='100'/><text y='.9em' x='50%' text-anchor='middle' font-size='70'>🎓</text></svg>">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="48" height="48" rx="12" fill="url(#logo-gradient)"/>
+                    <path d="M24 12L8 20V28L24 36L40 28V20L24 12Z" stroke="white" stroke-width="2" fill="none"/>
+                    <path d="M24 12V36M8 20L40 28M40 20L8 28" stroke="white" stroke-width="2"/>
+                    <circle cx="24" cy="24" r="4" fill="white"/>
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0" y1="0" x2="48" y2="48">
+                            <stop offset="0%" stop-color="#2563EB"/>
+                            <stop offset="100%" stop-color="#0F172A"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <span class="navbar-logo-text">Excellence<br>International</span>
+            </a>
+            
+            <div class="navbar-links">
+                <a href="index.html" class="navbar-link active">Home</a>
+                <a href="pages/about.html" class="navbar-link">About Us</a>
+                <div class="dropdown">
+                    <a href="pages/admissions.html" class="navbar-link">Admissions</a>
+                </div>
+                <a href="pages/academics.html" class="navbar-link">Academics</a>
+                <a href="pages/campus-life.html" class="navbar-link">Campus Life</a>
+                <a href="pages/faculty.html" class="navbar-link">Faculty</a>
+                <a href="pages/contact.html" class="navbar-link">Contact</a>
+            </div>
+            
+            <div class="navbar-actions">
+                <a href="pages/admissions.html" class="btn btn-primary">Apply Now</a>
+                <button class="mobile-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div style="position: absolute; inset: 0; background: linear-gradient(135deg, rgba(15, 23, 42, 0.95) 0%, rgba(37, 99, 235, 0.8) 50%, rgba(245, 158, 11, 0.3) 100%);"></div>
+            <div style="position: absolute; inset: 0; opacity: 0.1;">
+                <svg width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+                        </pattern>
+                    </defs>
+                    <rect width="100%" height="100%" fill="url(#grid)"/>
+                </svg>
+            </div>
+        </div>
+        
+        <div class="container hero-content">
+            <div class="hero-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+                CBSE Affiliated | NEP 2020 Ready
+            </div>
+            
+            <h1 class="hero-title">
+                Shaping Future Leaders<br>
+                Through <span class="highlight">Excellence</span> in Education
+            </h1>
+            
+            <p class="hero-subtitle">
+                Empowering students with academic excellence, innovation, character development, 
+                and global opportunities. Where tradition meets modernity in education.
+            </p>
+            
+            <div class="hero-actions">
+                <a href="pages/admissions.html" class="btn btn-accent btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                    </svg>
+                    Apply Now
+                </a>
+                <a href="#campus-visit" class="btn btn-outline btn-lg">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="16" y1="2" x2="16" y2="6"/>
+                        <line x1="8" y1="2" x2="8" y2="6"/>
+                        <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    Schedule Campus Visit
+                </a>
+            </div>
+            
+            <div class="hero-stats">
+                <div class="hero-stat" data-animate data-delay="0">
+                    <div class="hero-stat-number">
+                        <span class="counter" data-target="2500" data-suffix="+">0</span>
+                    </div>
+                    <div class="hero-stat-label">Students Enrolled</div>
+                </div>
+                <div class="hero-stat" data-animate data-delay="100">
+                    <div class="hero-stat-number">
+                        <span class="counter" data-target="150" data-suffix="+">0</span>
+                    </div>
+                    <div class="hero-stat-label">Expert Faculty</div>
+                </div>
+                <div class="hero-stat" data-animate data-delay="200">
+                    <div class="hero-stat-number">
+                        <span class="counter" data-target="98" data-suffix="%">0</span>
+                    </div>
+                    <div class="hero-stat-label">Board Results</div>
+                </div>
+                <div class="hero-stat" data-animate data-delay="300">
+                    <div class="hero-stat-number">
+                        <span class="counter" data-target="25" data-suffix="+">0</span>
+                    </div>
+                    <div class="hero-stat-label">Years of Excellence</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Elements -->
+        <div style="position: absolute; right: 5%; top: 50%; transform: translateY(-50%); width: 400px; height: 400px; opacity: 0.1;">
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="100" cy="100" r="80" stroke="white" stroke-width="2" fill="none"/>
+                <circle cx="100" cy="100" r="60" stroke="white" stroke-width="2" fill="none"/>
+                <circle cx="100" cy="100" r="40" stroke="white" stroke-width="2" fill="none"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- School Highlights -->
+    <section class="section bg-gradient">
+        <div class="container">
+            <div class="grid grid-cols-2 md:grid-cols-4" style="gap: var(--space-8);">
+                <div class="stats-card" data-animate>
+                    <div class="stats-card-number">
+                        <span class="counter" data-target="2500" data-suffix="+">0</span>
+                    </div>
+                    <div class="stats-card-label">Students Enrolled</div>
+                </div>
+                <div class="stats-card" data-animate data-delay="100">
+                    <div class="stats-card-number">
+                        <span class="counter" data-target="150" data-suffix="+">0</span>
+                    </div>
+                    <div class="stats-card-label">Faculty Members</div>
+                </div>
+                <div class="stats-card" data-animate data-delay="200">
+                    <div class="stats-card-number">
+                        <span class="counter" data-target="98" data-suffix="%">0</span>
+                    </div>
+                    <div class="stats-card-label">Board Results</div>
+                </div>
+                <div class="stats-card" data-animate data-delay="300">
+                    <div class="stats-card-number">
+                        <span class="counter" data-target="25" data-suffix="+">0</span>
+                    </div>
+                    <div class="stats-card-label">Years of Excellence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Academic Programs -->
+    <section class="section" id="programs">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+                    </svg>
+                    Our Programs
+                </span>
+                <h2 class="section-title">Academic Programs</h2>
+                <p class="section-subtitle">
+                    Comprehensive educational programs designed to nurture young minds from foundational years 
+                    through senior secondary, preparing them for global challenges.
+                </p>
+            </div>
+            
+            <div class="grid lg:grid-cols-4" style="gap: var(--space-8);">
+                <!-- Pre-Primary -->
+                <div class="card card-bordered" data-animate data-delay="0">
+                    <div class="card-image" style="height: 200px; border-radius: var(--radius-xl); overflow: hidden;">
+                        <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                            <rect fill="url(#grad1)" width="400" height="300"/>
+                            <defs>
+                                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FEF3C7"/>
+                                    <stop offset="100%" style="stop-color:#FDE68A"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="200" cy="120" r="60" fill="#F59E0B" opacity="0.3"/>
+                            <text x="200" y="200" text-anchor="middle" fill="#92400E" font-family="Poppins" font-size="24" font-weight="600">Pre-Primary</text>
+                            <text x="200" y="230" text-anchor="middle" fill="#B45309" font-family="Inter" font-size="14">Nursery to KG-2</text>
+                        </svg>
+                    </div>
+                    <div class="card-title">Pre-Primary</div>
+                    <p class="card-text">
+                        Foundation years focusing on holistic development through play-based learning, 
+                        sensory activities, and early literacy & numeracy skills.
+                    </p>
+                    <div class="flex items-center gap-2" style="margin-top: var(--space-4);">
+                        <span class="badge badge-accent">Ages 3-5</span>
+                        <span class="badge badge-outline">Play-Based</span>
+                    </div>
+                </div>
+                
+                <!-- Primary -->
+                <div class="card card-bordered" data-animate data-delay="100">
+                    <div class="card-image" style="height: 200px; border-radius: var(--radius-xl); overflow: hidden;">
+                        <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                            <rect fill="url(#grad2)" width="400" height="300"/>
+                            <defs>
+                                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#DBEAFE"/>
+                                    <stop offset="100%" style="stop-color:#93C5FD"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="200" cy="120" r="60" fill="#2563EB" opacity="0.3"/>
+                            <text x="200" y="200" text-anchor="middle" fill="#1E40AF" font-family="Poppins" font-size="24" font-weight="600">Primary</text>
+                            <text x="200" y="230" text-anchor="middle" fill="#1E3A8A" font-family="Inter" font-size="14">Class 1 to 5</text>
+                        </svg>
+                    </div>
+                    <div class="card-title">Primary School</div>
+                    <p class="card-text">
+                        Building strong academic foundations with emphasis on core subjects, 
+                        critical thinking, communication skills, and creative expression.
+                    </p>
+                    <div class="flex items-center gap-2" style="margin-top: var(--space-4);">
+                        <span class="badge badge-primary">Ages 6-10</span>
+                        <span class="badge badge-outline">CBSE</span>
+                    </div>
+                </div>
+                
+                <!-- Middle School -->
+                <div class="card card-bordered" data-animate data-delay="200">
+                    <div class="card-image" style="height: 200px; border-radius: var(--radius-xl); overflow: hidden;">
+                        <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                            <rect fill="url(#grad3)" width="400" height="300"/>
+                            <defs>
+                                <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#D1FAE5"/>
+                                    <stop offset="100%" style="stop-color:#6EE7B7"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="200" cy="120" r="60" fill="#10B981" opacity="0.3"/>
+                            <text x="200" y="200" text-anchor="middle" fill="#047857" font-family="Poppins" font-size="24" font-weight="600">Middle School</text>
+                            <text x="200" y="230" text-anchor="middle" fill="#065F46" font-family="Inter" font-size="14">Class 6 to 8</text>
+                        </svg>
+                    </div>
+                    <div class="card-title">Middle School</div>
+                    <p class="card-text">
+                        Comprehensive curriculum with STEM focus, language proficiency, 
+                        analytical skills, and introduction to competitive examinations.
+                    </p>
+                    <div class="flex items-center gap-2" style="margin-top: var(--space-4);">
+                        <span class="badge badge-success">Ages 11-13</span>
+                        <span class="badge badge-outline">STEM</span>
+                    </div>
+                </div>
+                
+                <!-- Senior Secondary -->
+                <div class="card card-bordered" data-animate data-delay="300">
+                    <div class="card-image" style="height: 200px; border-radius: var(--radius-xl); overflow: hidden;">
+                        <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                            <rect fill="url(#grad4)" width="400" height="300"/>
+                            <defs>
+                                <linearGradient id="grad4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#E0E7FF"/>
+                                    <stop offset="100%" style="stop-color:#A5B4FC"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="200" cy="120" r="60" fill="#6366F1" opacity="0.3"/>
+                            <text x="200" y="200" text-anchor="middle" fill="#4338CA" font-family="Poppins" font-size="24" font-weight="600">Senior Secondary</text>
+                            <text x="200" y="230" text-anchor="middle" fill="#3730A3" font-family="Inter" font-size="14">Class 9 to 12</text>
+                        </svg>
+                    </div>
+                    <div class="card-title">Senior Secondary</div>
+                    <p class="card-text">
+                        Board exam preparation with stream options (Science/Commerce/Humanities), 
+                        career counseling, and university placement support.
+                    </p>
+                    <div class="flex items-center gap-2" style="margin-top: var(--space-4);">
+                        <span class="badge" style="background: #E0E7FF; color: #4338CA;">Ages 14-17</span>
+                        <span class="badge badge-outline">Streams</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="section" style="background: var(--color-primary-50);" id="why-choose-us">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                    </svg>
+                    Why Excellence
+                </span>
+                <h2 class="section-title">Why Choose Us</h2>
+                <p class="section-subtitle">
+                    Discover what sets Excellence International School apart and makes us the preferred 
+                    choice for discerning parents seeking world-class education.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3" style="gap: var(--space-8);">
+                <div class="feature-card card" data-animate data-delay="0">
+                    <div class="feature-card-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <div class="card-title">Smart Classrooms</div>
+                    <p class="card-text">
+                        State-of-the-art interactive whiteboards, digital learning resources, 
+                        and technology-integrated teaching methodologies.
+                    </p>
+                </div>
+                
+                <div class="feature-card card" data-animate data-delay="100">
+                    <div class="feature-card-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <div class="card-title">Experienced Faculty</div>
+                    <p class="card-text">
+                        150+ highly qualified teachers with advanced degrees, professional development, 
+                        and passion for nurturing young minds.
+                    </p>
+                </div>
+                
+                <div class="feature-card card" data-animate data-delay="200">
+                    <div class="feature-card-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                            <polyline points="2 17 12 22 22 17"/>
+                            <polyline points="2 12 12 17 22 12"/>
+                        </svg>
+                    </div>
+                    <div class="card-title">STEM & Robotics Labs</div>
+                    <p class="card-text">
+                        Well-equipped laboratories for Physics, Chemistry, Biology, and dedicated 
+                        robotics & coding labs for hands-on learning.
+                    </p>
+                </div>
+                
+                <div class="feature-card card" data-animate data-delay="300">
+                    <div class="feature-card-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="7"/>
+                            <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                        </svg>
+                    </div>
+                    <div class="card-title">Sports Excellence</div>
+                    <p class="card-text">
+                        20+ acres of sports facilities including Olympic-size swimming pool, 
+                        basketball courts, athletics track, and multiple sports arenas.
+                    </p>
+                </div>
+                
+                <div class="feature-card card" data-animate data-delay="400">
+                    <div class="feature-card-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                        </svg>
+                    </div>
+                    <div class="card-title">Leadership Development</div>
+                    <p class="card-text">
+                        Student council, house system, community service programs, and 
+                        leadership workshops to build future leaders.
+                    </p>
+                </div>
+                
+                <div class="feature-card card" data-animate data-delay="500">
+                    <div class="feature-card-icon">
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            <path d="M9 12l2 2 4-4"/>
+                        </svg>
+                    </div>
+                    <div class="card-title">Safety & Security</div>
+                    <p class="card-text">
+                        24/7 CCTV surveillance, trained security personnel, restricted access, 
+                        fire safety systems, and first-aid facilities.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus Life Gallery -->
+    <section class="section" id="campus-life">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <polyline points="21 15 16 10 5 21"/>
+                    </svg>
+                    Campus Life
+                </span>
+                <h2 class="section-title">Life at Excellence</h2>
+                <p class="section-subtitle">
+                    Experience a vibrant campus life where academics meet extracurricular excellence. 
+                    Discover the numerous opportunities that await your child.
+                </p>
+            </div>
+            
+            <div class="gallery-grid" data-animate>
+                <div class="gallery-item">
+                    <svg viewBox="0 0 600 600" style="width: 100%; height: 100%;">
+                        <rect fill="url(#gallery1)" width="600" height="600"/>
+                        <defs>
+                            <linearGradient id="gallery1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#2563EB"/>
+                                <stop offset="100%" stop-color="#1E40AF"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="300" y="300" text-anchor="middle" fill="white" font-family="Poppins" font-size="28" font-weight="600">Academics</text>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Modern Academic Building</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                        <rect fill="url(#gallery2)" width="400" height="300"/>
+                        <defs>
+                            <linearGradient id="gallery2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#10B981"/>
+                                <stop offset="100%" stop-color="#047857"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-family="Poppins" font-size="24" font-weight="600">Sports</text>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Sports Complex</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                        <rect fill="url(#gallery3)" width="400" height="300"/>
+                        <defs>
+                            <linearGradient id="gallery3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#8B5CF6"/>
+                                <stop offset="100%" stop-color="#6D28D9"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-family="Poppins" font-size="24" font-weight="600">Cultural</text>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Cultural Events</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                        <rect fill="url(#gallery4)" width="400" height="300"/>
+                        <defs>
+                            <linearGradient id="gallery4" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#F59E0B"/>
+                                <stop offset="100%" stop-color="#D97706"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-family="Poppins" font-size="24" font-weight="600">Robotics</text>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Robotics Lab</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                        <rect fill="url(#gallery5)" width="400" height="300"/>
+                        <defs>
+                            <linearGradient id="gallery5" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#EC4899"/>
+                                <stop offset="100%" stop-color="#BE185D"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-family="Poppins" font-size="24" font-weight="600">Art & Music</text>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Art Studio</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <svg viewBox="0 0 400 300" style="width: 100%; height: 100%;">
+                        <rect fill="url(#gallery6)" width="400" height="300"/>
+                        <defs>
+                            <linearGradient id="gallery6" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#06B6D4"/>
+                                <stop offset="100%" stop-color="#0891B2"/>
+                            </linearGradient>
+                        </defs>
+                        <text x="200" y="150" text-anchor="middle" fill="white" font-family="Poppins" font-size="24" font-weight="600">Activities</text>
+                    </svg>
+                    <div class="gallery-overlay">
+                        <span class="gallery-caption">Student Activities</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section" style="background: var(--color-primary);" id="achievements">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge" style="background: rgba(245, 158, 11, 0.2); color: var(--color-accent);">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="8" r="7"/>
+                        <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/>
+                    </svg>
+                    Our Achievements
+                </span>
+                <h2 class="section-title" style="color: white;">Celebrating Excellence</h2>
+                <p class="section-subtitle" style="color: var(--color-primary-300);">
+                    Our students consistently achieve outstanding results in board examinations, 
+                    Olympiads, sports, and competitive examinations.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4" style="gap: var(--space-6);">
+                <div class="card" data-animate style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="text-align: center;">
+                        <div style="font-size: 48px; font-weight: 800; background: linear-gradient(135deg, var(--color-accent), #FCD34D); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: var(--space-2);">
+                            <span class="counter" data-target="98" data-suffix="%">0</span>
+                        </div>
+                        <div style="font-size: var(--text-lg); font-weight: 600; color: white;">Board Results</div>
+                        <div style="font-size: var(--text-sm); color: var(--color-primary-400); margin-top: var(--space-1);">Class X & XII Combined</div>
+                    </div>
+                </div>
+                
+                <div class="card" data-animate data-delay="100" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="text-align: center;">
+                        <div style="font-size: 48px; font-weight: 800; background: linear-gradient(135deg, var(--color-success), #34D399); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: var(--space-2);">
+                            <span class="counter" data-target="150" data-suffix="+">0</span>
+                        </div>
+                        <div style="font-size: var(--text-lg); font-weight: 600; color: white;">Olympiad Winners</div>
+                        <div style="font-size: var(--text-sm); color: var(--color-primary-400); margin-top: var(--space-1);">National & International</div>
+                    </div>
+                </div>
+                
+                <div class="card" data-animate data-delay="200" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="text-align: center;">
+                        <div style="font-size: 48px; font-weight: 800; background: linear-gradient(135deg, var(--color-secondary), #60A5FA); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: var(--space-2);">
+                            <span class="counter" data-target="200" data-suffix="+">0</span>
+                        </div>
+                        <div style="font-size: var(--text-lg); font-weight: 600; color: white;">Sports Champions</div>
+                        <div style="font-size: var(--text-sm); color: var(--color-primary-400); margin-top: var(--space-1);">State & National Level</div>
+                    </div>
+                </div>
+                
+                <div class="card" data-animate data-delay="300" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                    <div style="text-align: center;">
+                        <div style="font-size: 48px; font-weight: 800; background: linear-gradient(135deg, #EC4899, #F472B6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: var(--space-2);">
+                            <span class="counter" data-target="95" data-suffix="%">0</span>
+                        </div>
+                        <div style="font-size: var(--text-lg); font-weight: 600; color: white;">University Placements</div>
+                        <div style="font-size: var(--text-sm); color: var(--color-primary-400); margin-top: var(--space-1);">Top Indian & Global Varsities</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                    </svg>
+                    Testimonials
+                </span>
+                <h2 class="section-title">What Parents Say</h2>
+                <p class="section-subtitle">
+                    Hear from our school community about their experiences and the transformative 
+                    journey their children have embarked on.
+                </p>
+            </div>
+            
+            <div class="testimonials-wrapper" data-animate>
+                <div class="testimonials-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote">"</div>
+                            <div class="testimonial-rating">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <p class="testimonial-text">
+                                "The transformation I've seen in my daughter is remarkable. The school's holistic approach 
+                                to education has helped her develop confidence, creativity, and a genuine love for learning."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">PS</div>
+                                <div class="testimonial-info">
+                                    <h4>Priya Sharma</h4>
+                                    <p>Parent, Class 10 Student</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote">"</div>
+                            <div class="testimonial-rating">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <p class="testimonial-text">
+                                "Outstanding faculty, excellent infrastructure, and a nurturing environment. My son scored 
+                                98% in his boards and got into IIT. The foundation he received here was instrumental."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">RK</div>
+                                <div class="testimonial-info">
+                                    <h4>Rajesh Kumar</h4>
+                                    <p>Parent, IIT-JEE Success Story</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote">"</div>
+                            <div class="testimonial-rating">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <p class="testimonial-text">
+                                "The school's emphasis on both academics and extracurricular activities has helped my child 
+                                discover their passion for robotics. They're now representing India internationally!"
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">AM</div>
+                                <div class="testimonial-info">
+                                    <h4>Anita Mehta</h4>
+                                    <p>Parent, Robotics Champion</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-content">
+                            <div class="testimonial-quote">"</div>
+                            <div class="testimonial-rating">
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                                <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                            </div>
+                            <p class="testimonial-text">
+                                "As an alumnus, I can say the values and education I received here have shaped my entire career. 
+                                I'm proud to now send my own children to Excellence International."
+                            </p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar">VJ</div>
+                                <div class="testimonial-info">
+                                    <h4>Dr. Vikram Joshi</h4>
+                                    <p>Alumni & Parent</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonial-controls">
+                    <button class="testimonial-btn testimonial-prev" aria-label="Previous">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                    </button>
+                    <div class="testimonial-dots"></div>
+                    <button class="testimonial-btn testimonial-next" aria-label="Next">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News & Events -->
+    <section class="section" style="background: var(--color-primary-50);" id="news">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M19 20H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v1m2 13a2 2 0 0 1-2-2V9a2 2 0 0 0-2-2h-1"/>
+                        <path d="M13 16h-2v-2"/>
+                        <path d="M13 12h-2v-2"/>
+                    </svg>
+                    News & Events
+                </span>
+                <h2 class="section-title">Stay Updated</h2>
+                <p class="section-subtitle">
+                    Keep up with the latest happenings, achievements, and announcements from our vibrant school community.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3" style="gap: var(--space-8);">
+                <div class="card" data-animate>
+                    <div class="card-image" style="height: 180px; border-radius: var(--radius-xl); overflow: hidden;">
+                        <svg viewBox="0 0 400 200" style="width: 100%; height: 100%;">
+                            <rect fill="url(#news1)" width="400" height="200"/>
+                            <defs>
+                                <linearGradient id="news1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#2563EB"/>
+                                    <stop offset="100%" stop-color="#1E40AF"/>
+                                </linearGradient>
+                            </defs>
+                            <text x="200" y="100" text-anchor="middle" fill="white" font-family="Poppins" font-size="18" font-weight="600">Annual Day 2026</text>
+                        </svg>
+                    </div>
+                    <div class="flex items-center gap-4" style="margin-bottom: var(--space-3);">
+                        <span class="badge badge-primary">Event</span>
+                        <span style="font-size: var(--text-sm); color: var(--color-text-muted);">Jan 15, 2026</span>
+                    </div>
+                    <div class="card-title">Grand Annual Day Celebration</div>
+                    <p class="card-text">
+                        Join us for our spectacular annual day featuring cultural performances, award ceremonies, and student achievements showcase.
+                    </p>
+                </div>
+                
+                <div class="card" data-animate data-delay="100">
+                    <div class="card-image" style="height: 180px; border-radius: var(--radius-xl); overflow: hidden;">
+                        <svg viewBox="0 0 400 200" style="width: 100%; height: 100%;">
+                            <rect fill="url(#news2)" width="400" height="200"/>
+                            <defs>
+                                <linearGradient id="news2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#10B981"/>
+                                    <stop offset="100%" stop-color="#047857"/>
+                                </linearGradient>
+                            </defs>
+                            <text x="200" y="100" text-anchor="middle" fill="white" font-family="Poppins" font-size="18" font-weight="600">Admissions Open</text>
+                        </svg>
+                    </div>
+                    <div class="flex items-center gap-4" style="margin-bottom: var(--space-3);">
+                        <span class="badge badge-success">Admission</span>
+                        <span style="font-size: var(--text-sm); color: var(--color-text-muted);">Jan 10, 2026</span>
+                    </div>
+                    <div class="card-title">Admissions Open for 2026-27</div>
+                    <p class="card-text">
+                        Applications are now being accepted for the academic year 2026-27. Limited seats available for all classes from Nursery to Class 12.
+                    </p>
+                </div>
+                
+                <div class="card" data-animate data-delay="200">
+                    <div class="card-image" style="height: 180px; border-radius: var(--radius-xl); overflow: hidden;">
+                        <svg viewBox="0 0 400 200" style="width: 100%; height: 100%;">
+                            <rect fill="url(#news3)" width="400" height="200"/>
+                            <defs>
+                                <linearGradient id="news3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#F59E0B"/>
+                                    <stop offset="100%" stop-color="#D97706"/>
+                                </linearGradient>
+                            </defs>
+                            <text x="200" y="100" text-anchor="middle" fill="white" font-family="Poppins" font-size="18" font-weight="600">Olympiad Results</text>
+                        </svg>
+                    </div>
+                    <div class="flex items-center gap-4" style="margin-bottom: var(--space-3);">
+                        <span class="badge badge-accent">Achievement</span>
+                        <span style="font-size: var(--text-sm); color: var(--color-text-muted);">Jan 5, 2026</span>
+                    </div>
+                    <div class="card-title">25 Students Clear Olympiads</div>
+                    <p class="card-text">
+                        Congratulations to our brilliant students who have qualified for the national level Olympiad examinations in various subjects.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions CTA -->
+    <section class="section" id="admissions-cta">
+        <div class="container">
+            <div class="card card-xl" data-animate style="background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-secondary-800) 100%); border: none; overflow: hidden; position: relative;">
+                <div style="position: absolute; top: -50%; right: -20%; width: 500px; height: 500px; background: rgba(255,255,255,0.05); border-radius: 50%;"></div>
+                <div style="position: absolute; bottom: -30%; left: -10%; width: 300px; height: 300px; background: rgba(245,158,11,0.1); border-radius: 50%;"></div>
+                
+                <div style="position: relative; z-index: 1; text-align: center;">
+                    <span class="badge badge-glow" style="margin-bottom: var(--space-4);">Admissions Open</span>
+                    <h2 style="font-size: var(--text-4xl); font-weight: 800; color: white; margin-bottom: var(--space-4);">
+                        Begin Your Child's<br>Journey to Excellence
+                    </h2>
+                    <p style="font-size: var(--text-lg); color: rgba(255,255,255,0.9); max-width: 600px; margin: 0 auto var(--space-8);">
+                        Join our prestigious institution and give your child the gift of world-class education, 
+                        holistic development, and a foundation for lifetime success.
+                    </p>
+                    <div class="flex justify-center gap-4" style="flex-wrap: wrap;">
+                        <a href="pages/admissions.html" class="btn btn-accent btn-xl">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/>
+                            </svg>
+                            Apply Now
+                        </a>
+                        <a href="#" class="btn btn-outline btn-xl">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="7 10 12 15 17 10"/>
+                                <line x1="12" y1="15" x2="12" y2="3"/>
+                            </svg>
+                            Download Prospectus
+                        </a>
+                    </div>
+                    <div style="margin-top: var(--space-8); padding-top: var(--space-6); border-top: 1px solid rgba(255,255,255,0.1);">
+                        <p style="font-size: var(--text-sm); color: rgba(255,255,255,0.7);">
+                            📞 For inquiries: +91 98765 43210 | ✉️ admissions@excellence.edu.in
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="flex items-center gap-3" style="margin-bottom: var(--space-4);">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="48" height="48" rx="12" fill="url(#footer-logo)"/>
+                            <path d="M24 12L8 20V28L24 36L40 28V20L24 12Z" stroke="white" stroke-width="2" fill="none"/>
+                            <path d="M24 12V36M8 20L40 28M40 20L8 28" stroke="white" stroke-width="2"/>
+                            <circle cx="24" cy="24" r="4" fill="white"/>
+                            <defs>
+                                <linearGradient id="footer-logo" x1="0" y1="0" x2="48" y2="48">
+                                    <stop offset="0%" stop-color="#2563EB"/>
+                                    <stop offset="100%" stop-color="#0F172A"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span class="navbar-logo-text" style="color: white;">Excellence<br>International School</span>
+                    </a>
+                    <p>
+                        Shaping future leaders through academic excellence, innovation, and character development since 1999.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="white"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <div class="footer-links">
+                        <a href="pages/about.html" class="footer-link">About Us</a>
+                        <a href="pages/admissions.html" class="footer-link">Admissions</a>
+                        <a href="pages/academics.html" class="footer-link">Academics</a>
+                        <a href="pages/campus-life.html" class="footer-link">Campus Life</a>
+                        <a href="pages/faculty.html" class="footer-link">Faculty</a>
+                        <a href="pages/contact.html" class="footer-link">Contact</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Academics</h4>
+                    <div class="footer-links">
+                        <a href="#" class="footer-link">Pre-Primary</a>
+                        <a href="#" class="footer-link">Primary School</a>
+                        <a href="#" class="footer-link">Middle School</a>
+                        <a href="#" class="footer-link">Senior Secondary</a>
+                        <a href="#" class="footer-link">Board Results</a>
+                        <a href="#" class="footer-link">Scholarships</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Contact Info</h4>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <p>Excellence Valley, Education Lane<br>Sector 62, Noida, UP 201301</p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        <p>+91 98765 43210</p>
+                    </div>
+                    <div class="footer-contact-item">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                            <polyline points="22,6 12,13 2,6"/>
+                        </svg>
+                        <p>info@excellence.edu.in</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© 2026 Excellence International School. All rights reserved.</p>
+                <div class="flex gap-6">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                    <a href="#" class="footer-link">Sitemap</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top" style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; border-radius: 50%; background: var(--color-secondary); color: white; border: none; cursor: pointer; box-shadow: var(--shadow-lg); display: flex; align-items: center; justify-content: center; opacity: 0; visibility: hidden; transition: all var(--transition-normal); z-index: var(--z-sticky);">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"/>
+        </svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
